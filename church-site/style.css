@@ -1,0 +1,1128 @@
+/* ===========================
+RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Pretendard',sans-serif;
+    color:#222;
+    background:#faf8f4;
+    line-height:1.8;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+section{
+    padding:120px 8%;
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    padding:28px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    z-index:999;
+
+    background:rgba(0,0,0,.18);
+
+    backdrop-filter:blur(14px);
+    
+    transition:.4s;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo{
+        color:#fff;      /* 헤더가 흰 글씨라면 */
+
+    text-decoration:none;
+
+    cursor:pointer;font-size:30px;
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    color:inherit;
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:25px;
+
+    font-family:'Noto Serif KR', serif;
+
+    font-weight:600;
+
+    color:#fff;
+
+    text-decoration:none;
+
+}
+
+.cross{
+
+    font-size:34px;
+
+    color:#b6945c;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    line-height:1;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:40px;
+
+}
+
+nav a{
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+.button{
+
+    transition:.35s;
+
+    letter-spacing:1px;
+
+}
+
+.button:hover{
+
+    background:white;
+
+    color:#222;
+
+    transform:translateY(-3px);
+
+}
+    opacity:.65;
+
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    background:url("image/hero.jpg") center center/cover no-repeat;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:url("image/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    animation:zoomHero 18s ease-in-out infinite alternate;
+
+    transform:scale(1);
+
+    z-index:0;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+    z-index:1;
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    
+}
+
+
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.45);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    text-align:center;
+
+    color:white;
+
+    max-width:900px;
+
+    padding:20px;
+
+}
+
+.hero-small{
+
+    letter-spacing:5px;
+
+    font-size:13px;
+
+    opacity:.9;
+
+}
+
+.hero h1{
+
+    font-family:'Noto Serif KR',serif;
+
+    font-size:68px;
+
+    font-weight:400;
+
+    line-height:1.35;
+
+    margin:25px 0;
+
+}
+
+.hero-description{
+
+    font-size:20px;
+
+    opacity:.9;
+
+}
+
+.button{
+
+    display:inline-block;
+
+    margin-top:55px;
+
+    padding:16px 42px;
+
+    border:1px solid white;
+
+    color:white;
+
+    transition:.35s;
+
+}
+
+.button:hover{
+
+    background:white;
+
+    color:#222;
+
+}
+
+/* ===========================
+ABOUT
+=========================== */
+
+.about{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+    max-width:1400px;
+
+    margin:auto;
+
+}
+
+.about img{
+
+    border-radius:20px;
+
+}
+
+.about span{
+
+    color:#b6945c;
+
+    letter-spacing:4px;
+
+    font-size:13px;
+
+}
+
+.about h2{
+
+    font-family:'Noto Serif KR',serif;
+
+    font-size:48px;
+
+    font-weight:400;
+
+    margin:25px 0;
+
+    line-height:1.35;
+
+}
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent; /* 배경 투명 */
+  color: #222222;               /* 글씨 색상 (어두운색) */
+  border: 1px solid #222222;     /* 테두리 선 */
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* 마우스를 올리면 배경이 차오르는 효과 */
+.button:hover {
+  background-color: #222222;
+  color: #ffffff;
+}
+.about p{
+
+    color:#666;
+
+    font-size:17px;
+
+}
+
+/* ===========================
+WORSHIP
+=========================== */
+
+.worship{
+
+    background:white;
+
+}
+
+.worship h2{
+
+    font-family:'Noto Serif KR',serif;
+
+    font-size:44px;
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.worship-list{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.worship-list div{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:28px 0;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+.worship-list strong{
+
+    font-size:22px;
+
+    font-weight:500;
+
+}
+
+.worship-list span{
+
+    color:#777;
+
+}
+
+/* ===========================
+SERMON
+=========================== */
+
+.sermon{
+
+    padding:140px 8%;
+    background:white;
+
+}
+
+.section-header{
+
+    text-align:center;
+    margin-bottom:70px;
+
+}
+
+.section-header span{
+
+    color:#b6945c;
+    letter-spacing:4px;
+    font-size:13px;
+
+}
+
+.section-header h2{
+
+    margin:20px 0;
+    font-size:46px;
+    font-family:'Noto Serif KR',serif;
+    font-weight:400;
+
+}
+
+.section-header p{
+
+    color:#777;
+
+}
+
+/* 가운데 정렬 */
+
+.sermon-grid{
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.sermon-card{
+
+    width:100%;
+    max-width:900px;
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.12);
+
+    transition:.35s;
+
+    text-decoration:none;
+
+    color:#222;
+
+}
+
+.sermon-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.sermon-card img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+}
+
+.sermon-text{
+
+    padding:45px;
+
+    text-align:center;
+
+}
+
+.sermon-text h3{
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+    font-family:'Noto Serif KR', serif;
+
+}
+
+.sermon-text p{
+
+    color:#666;
+
+    font-size:18px;
+
+}
+/* ===========================
+COMMUNITY
+=========================== */
+
+.community h2{
+
+    text-align:center;
+
+    font-family:'Noto Serif KR',serif;
+
+    font-size:44px;
+
+    margin-bottom:60px;
+
+}
+
+.community-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.community-grid article{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:80px 40px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.community-grid article:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.community-grid h3{
+
+    font-size:24px;
+
+}
+
+/* ===========================
+LOCATION
+=========================== */
+
+.location{
+
+    display:grid;
+
+    grid-template-columns:420px 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+    background:#f6f4ef;
+
+}
+
+.location-info span{
+
+    color:#b6945c;
+
+    letter-spacing:4px;
+
+    font-size:13px;
+
+}
+
+.location-info h2{
+
+    margin:18px 0 35px;
+
+    font-size:46px;
+
+    font-family:'Noto Serif KR',serif;
+
+    font-weight:400;
+
+}
+
+.location-info p{
+
+    margin:10px 0;
+
+    color:#666;
+
+    line-height:1.9;
+
+}
+
+.map{
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.12);
+
+}
+
+.map iframe{
+
+    width:100%;
+
+    height:520px;
+
+    border:0;
+
+    display:block;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+    background:#131922;
+
+    color:#999;
+
+    text-align:center;
+
+    padding:45px 20px;
+
+}
+
+footer h3{
+
+    color:white;
+
+    margin-bottom:12px;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    nav{
+
+        display:none;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .about{
+
+        grid-template-columns:1fr;
+
+    }
+.pastor{
+
+    grid-template-columns:1fr;
+
+}
+    .community-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .worship-list div{
+
+        flex-direction:column;
+
+        gap:10px;
+
+        text-align:center;
+
+    }
+
+    .location{
+
+    grid-template-columns:1fr;
+
+}
+
+.map iframe{
+
+    height:380px;
+
+.footer-info{
+
+    flex-direction:column;
+
+    gap:45px;
+
+}}
+
+}/* ======================
+HEADER ACTIVE
+====================== */
+
+header.active{
+
+    background:white;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
+header.active{
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(20px);
+
+}
+}
+
+header.active .logo{
+
+    color:#222;
+
+}
+
+header.active nav a{
+
+    color:#222;
+
+}
+
+
+/* ======================
+FADE UP
+====================== */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}@keyframes zoomHero{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.12);
+
+    }
+
+}.scroll-down{
+
+    margin-top:80px;
+
+    letter-spacing:5px;
+
+    font-size:12px;
+
+    opacity:.7;
+
+    animation:scrollMove 2s infinite;
+
+}
+
+@keyframes scrollMove{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}/* ===========================
+PASTOR
+=========================== */
+
+.pastor{
+
+    max-width:1400px;
+
+    margin:120px auto;
+
+    padding:0 8%;
+
+    display:grid;
+
+    grid-template-columns:380px 1fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.pastor-image img{
+
+    border-radius:18px;
+
+    width:100%;
+
+}
+
+.pastor-text span{
+
+    color:#b6945c;
+
+    letter-spacing:4px;
+
+    font-size:13px;
+
+}
+
+.pastor-text h2{
+
+    margin:20px 0;
+
+    font-family:'Noto Serif KR',serif;
+
+    font-size:42px;
+
+    font-weight:400;
+
+}
+
+.pastor-text p{
+
+    color:#666;
+
+    line-height:2;
+
+/* ==========================
+FOOTER
+========================== */
+
+.footer{
+
+    background:#17385f;
+    color:white;
+    padding:90px 8% 50px;
+
+}
+
+.footer-container{
+
+    max-width:1200px;
+    margin:0 auto;
+    text-align:center;
+
+}
+
+.footer-info{
+
+    display:flex;
+    justify-content:center;
+    gap:120px;
+
+    margin-bottom:60px;
+
+}
+
+.footer-info h4{
+
+    color:#c9a86a;
+    font-size:13px;
+    letter-spacing:3px;
+    margin-bottom:18px;
+    font-weight:600;
+
+}
+
+.footer-info p{
+
+    color:#e8e8e8;
+    line-height:1.9;
+    font-size:16px;
+
+}
+
+.copyright{
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    padding-top:28px;
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    color:rgba(255,255,255,.65);
+
+}
+/* 페이지 배너 */
+.page-banner {
+  background: linear-gradient(135deg, var(--dawn-indigo), var(--dawn-slate));
+  color: white;
+  text-align: center;
+  padding: 90px 20px 70px;
+}
+
+.banner-eyebrow {
+  color: var(--dawn-gold);
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.page-banner h1 {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 34px;
+}
+
+/* 인사말 split 레이아웃 */
+.greeting {
+  display: flex;
+  gap: 50px;
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+  align-items: center;
+}
+
+.greeting-image img {
+  width: 280px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.greeting-text span {
+  color: var(--dawn-gold);
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 500;
+}
+
+.greeting-text h2 {
+  margin-top: 8px;
+}
+
+.signature {
+  margin-top: 20px;
+  font-family: 'Noto Serif KR', serif;
+  font-weight: 600;
+}
+
+/* 비전 카드 */
+.vision {
+  background-color: #F1ECE2;
+  padding: 70px 20px;
+}
+
+.vision .section-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.vision-card {
+  background: white;
+  padding: 30px 24px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.vision-number {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 28px;
+  color: var(--dawn-gold);
+}
+
+.vision-card h3 {
+  font-size: 17px;
+  margin: 12px 0 8px;
+}
+
+.vision-card p {
+  font-size: 14px;
+  color: var(--dawn-slate);
+}
+
+/* 연혁 타임라인 */
+.history {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.history .section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  border-left: 2px solid var(--dawn-gold);
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 30px 24px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--dawn-gold);
+}
+
+.timeline-year {
+  font-family: 'Noto Serif KR', serif;
+  font-weight: 600;
+  color: var(--dawn-indigo);
+  display: block;
+}
+
+.timeline-event {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+/* 모바일 */
+@media (max-width: 700px) {
+  .greeting {
+    flex-direction: column;
+  }
+  .greeting-image img {
+    width: 100%;
+    height: 240px;
+  }
+}}
